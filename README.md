@@ -14,7 +14,7 @@ $\color{#f4f2f2}\text{ㅤwipㅤ}$
   
 <p align="center"
   
-  [新book](https://miguelohara.atabook.org/)
+  [新book](https://miguelohara.atabook.org/)⠀⠀⠀⠀⠀[rentry](https://rentry.co/beyondmiguel)
   
 <p align="center">
 
