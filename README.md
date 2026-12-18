@@ -5,19 +5,6 @@
 <a href="https://hits.sh/github.com/2099s/"><img alt="Hits" src="https://hits.sh/github.com/2099s.svg?style=flat-square&label=spiders&color=D9041C&labelColor=02020e"/></a>
 <p align="center">
 
-
-
-<p align="center">
-$\color{#f4f2f2}\text{ㅤwipㅤ}$
-<p align="center">
-
-  
-<p align="center"
-  
-  [新book](https://miguelohara.atabook.org/)
-  
-<p align="center">
-
 <details>
   <summary>  $\color{#f4f2f2}\text{ㅤawardsㅤ}$</summary>
 
