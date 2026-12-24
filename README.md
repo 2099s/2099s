@@ -1,6 +1,6 @@
 <div align="center">
 <details>
-<summary align="center">${\color{#9C0008}𝐏\color{#9C0008}𝐨\color{#CC000A}𝐧\color{#ED000B}𝐲 \space \color{#F70C17}𝐓\color{#ED000B}𝐨 \color{#CC000A}𝐰\color{#9C0008}𝐧\color{#6E0005}′𝐬 \space \color{#9C0008}𝐌\color{#CC000A}𝐢\color{#ED000B}𝐠 \color{#F70C17}𝐮\color{#ED000B}𝐞\color{#CC000A}𝐥 \space \color{#9C0008}𝐎′ \color{#6E0005} 𝐇\color{#9C0008}𝐚\color{#CC000A}𝐫\color{#ED000B}𝐚}$</summary>
+<summary align="center">${\color{#9C0008}𝐏\color{#9C0008}𝐨\color{#CC000A}𝐧\color{#ED000B}𝐲 \space \color{#F70C17}𝐓\color{#ED000B}𝐨 \color{#CC000A}𝐰\color{#9C0008}𝐧\color{#6E0005}′𝐬 \space \color{#9C0008}𝐌\color{#CC000A}𝐢\color{#ED000B}𝐠 \color{#F70C17}𝐮\color{#ED000B}𝐞\color{#CC000A}𝐥 \space \color{#9C0008}𝐎′ \color{#6E0005} 𝐇\color{#9C0008}𝐚\color{#CC000A}𝐫\color{#ED000B}𝐚}$(titles)</summary>
 
 𝐭𝐡𝐚𝐧𝐤𝐬 𝐲'𝐚𝐥𝐥!!
 
