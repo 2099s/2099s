@@ -1,7 +1,7 @@
 
  <div align="center">
 <details>
-<summary align="center">$$\color{#f4f2f2}\text{ㅤtitlesㅤ}$</summary>
+<summary align="center">$\text{\small\it\color{#f4f2f2}{titles }}$</summary>
 
 <p align="center">
 <sub>
