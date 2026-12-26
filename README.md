@@ -53,7 +53,9 @@
 <a href="https://github.com/pony-town-nominations">pt nominations</a> 
 ⠀⠀
 <a href="https://github.com/PT-OF-CHRISTMAS">pt of christmas</a> 
-&nbsp; · &nbsp; 
+&nbsp; · &nbsp;
+<a href="https://github.com/pt-of-jollyness">pt of jollyness</a>
+⠀⠀
 <a href="https://github.com/piddlesjet">pt piddles.jet</a> 
 ⠀⠀ 
 <a href="https://github.com/Ponytowns-rewards">pt rewards</a> 
@@ -71,3 +73,4 @@
 </p>
 </details>
 </div>
+
