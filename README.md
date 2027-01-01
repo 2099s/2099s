@@ -27,7 +27,9 @@
 <a href="https://github.com/Ponyhonors">pony honors</a> 
 ⠀⠀
 <a href="https://github.com/ponytown-nominations">pony town nominations</a> 
-&nbsp; · &nbsp; 
+&nbsp; · &nbsp;
+<a href="https://github.com/PT-Badges">pt badges</a>
+  ⠀⠀
 <a href="https://github.com/PonyTown-collective">pt collective</a> 
 ⠀⠀
 <a href="https://github.com/pt-contributers">pt contributers</a> 
